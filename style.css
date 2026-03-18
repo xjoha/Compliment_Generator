@@ -1,0 +1,137 @@
+html{
+    height:100%;
+} 
+
+body{
+    margin:0;
+    height:100%;
+    overflow:hidden;
+    background-image:url("images/slide.png");
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat: no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+
+}
+
+.container{
+    position:relative;
+    width:900px;
+    text-align:center;
+}
+
+.small-text{
+    position:absolute;
+    color:#ffffff;
+    font-size:25px;
+    margin-top: -220px;
+    left: 300px;
+    font-weight:700;
+    letter-spacing:2px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+h1{
+    position:absolute;
+    left:130px;
+    color:#d83c57;
+    font-size:85px;
+    margin-top:-150px;
+    font-family: 'Dynalight', cursive;
+}
+
+button{
+    position:absolute;
+    padding:22px 50px;
+    left:330px;
+    background:#e0465d;
+    color:white;
+
+    border:none;
+    border-radius:30px;
+
+    font-size:25px;
+    cursor:pointer;
+
+    box-shadow:0 5px 12px rgba(0,0,0,0.2);
+
+    transition:0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+#message{
+    position:absolute;
+    margin-top:100px;
+    left:50%;
+    transform:translateX(-50%) translateY(20px);
+    width:max-content;
+    font-size:50px;
+    color:#a31933;
+    font-family: 'Spectral', cursive !important;
+    font-weight: 600;
+    opacity: 0; 
+    transition: all 0.6s ease;
+    animation: fadeIn 1.5s ease;
+}
+
+.ribbon_down{
+    position:absolute;
+    top:250px;
+    left:74%;
+    transform:translateX(-50%);
+    width:780px;
+}
+
+.tulip-leftup{
+    position:absolute;
+    top:-350px;
+    left:-350px;
+    width:450px;
+    animation: floatPetal 6s ease-in-out infinite;
+}
+
+.tulip-leftdown{
+    position:absolute;
+    bottom:-400px;
+    left:-300px;
+    width:400px;
+    animation: floatPetal 7s ease-in-out infinite;
+}
+
+.tulip-right{
+    position:absolute;
+    top:-250px;
+    right:-320px;
+    width:420px;
+    animation: floatPetal 5s ease-in-out infinite;
+}
+
+img{
+    display:block;
+    max-width:none;
+}
+
+@keyframes floatPetal {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(3deg);
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
