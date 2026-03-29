@@ -2,11 +2,16 @@ const button = document.getElementById("btn");
 const message = document.getElementById("message");
 
 const compliments = [
-  "Aww cutiee, all the best for your exam tomorrow!!",
-  "Dont stress, do your best and forget the rest, good luck✨",
-  "Who's gonna ace the exams?? Sweetheart, you are🌸",
-  "Just give your best, im proud of you no matter what!!",
-  "Your smile could fix someone's day"
+  "Youve got the kind of vibe WiFi signals wish they had—strong and everywhere.",
+  "If charm were a currency, youd casually be an economy.",
+  "Youre the human version of this turned out better than expected.",
+  "Honestly, you feel like a plot twist—in the best possible way.",
+  "If coolness had a face, itd be nervously trying to look like you.",
+  "Youre proof that the universe has a sense of aesthetics.",
+  "You walk in like background music should start playing.",
+  "Youre the reason effortless is a compliment.",
+  "Even your chaos probably has good lighting.",
+  "Youve got main-character energy without even trying.",
 ];
 
 button.addEventListener("click", function(){
