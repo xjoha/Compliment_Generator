@@ -82,7 +82,10 @@ button:hover {
     animation: fadeIn 1.5s ease;
     max-width:500px;       
     text-align:center;    
-    word-wrap:break-word; 
+    display:-webkit-box;
+    -webkit-line-clamp:2;        
+    -webkit-box-orient:vertical;
+    overflow:hidden; 
     line-height:1.4;       
     margin-left:auto;
     margin-right:auto;
